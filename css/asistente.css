@@ -120,18 +120,19 @@ body {
 
 /* Mensajes del asistente */
 
-   .mensaje-asistente {
-       background: var(--azul);
-       color: var(--blanco);
-       padding: 16px 20px;
-       border-radius: 14px 14px 14px 3px;
-       max-width: 85%;
-       width: fit-content;
-       line-height: 1.5;
-       font-size: 15px;
-       text-align: center;
-       box-shadow: 0 3px 8px rgba(10, 31, 68, 0.12);
-   }
+.mensaje-asistente {
+    background: var(--azul);
+    color: var(--blanco);
+    padding: 16px 20px;
+    border-radius: 14px 14px 14px 3px;
+    max-width: 85%;
+    width: fit-content;
+    line-height: 1.5;
+    font-size: 15px;
+    text-align: center;
+    align-self: center;
+    box-shadow: 0 3px 8px rgba(10, 31, 68, 0.12);
+}
 
 /* Botones de selección */
 
