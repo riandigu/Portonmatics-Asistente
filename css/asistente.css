@@ -113,6 +113,63 @@ body {
     #asistente-contenido {
         padding: 18px;
     }
+   
+/* =====================================
+   COMPONENTES VISUALES DEL ASISTENTE
+===================================== */
+
+/* Mensajes del asistente */
+
+.mensaje-asistente {
+    background: var(--azul);
+    color: var(--blanco);
+    padding: 16px 20px;
+    border-radius: 14px 14px 14px 3px;
+    max-width: 85%;
+    width: fit-content;
+    line-height: 1.5;
+    font-size: 15px;
+    box-shadow: 0 3px 8px rgba(10, 31, 68, 0.12);
+}
+
+/* Botones de selección */
+
+.opcion-asistente {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid #C7DFEF;
+    border-radius: 10px;
+    background: var(--celeste);
+    color: var(--azul);
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s,
+                transform 0.2s;
+}
+
+/* Efecto al pasar el cursor */
+
+.opcion-asistente:hover {
+    background: #D5EBFA;
+    border-color: #72B6DF;
+    transform: translateY(-1px);
+}
+
+/* Efecto al seleccionar */
+
+.opcion-asistente:active {
+    transform: scale(0.99);
+}
+
+/* Accesibilidad mediante teclado */
+
+.opcion-asistente:focus-visible {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 3px;
+}
+
 
     .identidad h1 {
         font-size: 20px;
