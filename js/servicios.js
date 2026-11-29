@@ -1,35 +1,28 @@
 
-/* =========================================
-   PORTÓNMATICS - CONFIGURACIÓN DE SERVICIOS
-   Recorridos y alternativas del asistente
-========================================= */
-
 const Servicios = {
 
     portones: {
-
         pregunta: "¿Qué necesitas hacer con tu portón?",
-
         opciones: [
-            {
-                texto: "Fabricar e instalar un portón nuevo",
-                destino: "nuevo"
-            },
-            {
-                texto: "Reparar un portón existente",
-                destino: "reparar"
-            },
-            {
-                texto: "Automatizar un portón que ya tengo",
-                destino: "automatizar"
-            },
-            {
-                texto: "Modificar o ampliar un portón existente",
-                destino: "modificar"
-            }
+            { texto: "Fabricar e instalar un portón nuevo", destino: "nuevo" },
+            { texto: "Reparar un portón existente", destino: "reparar" },
+            { texto: "Automatizar un portón que ya tengo", destino: "automatizar" },
+            { texto: "Modificar o ampliar un portón existente", destino: "modificar" }
         ]
+    },
 
+    nuevo: {
+        pregunta: "¿Qué tipo de portón necesitas fabricar?",
+        opciones: [
+            { texto: "Portón corredera (deslizante)", destino: "nuevo_corredera" },
+            { texto: "Portón batiente", destino: "nuevo_batiente" },
+            { texto: "Portón autoportante", destino: "nuevo_autoportante" },
+            { texto: "No estoy seguro, necesito orientación", destino: "nuevo_orientacion" }
+        ]
     }
+
+};
+
 
 };
 
