@@ -120,12 +120,15 @@ const Asistente = (() => {
     }
 
     // Selección del recorrido correspondiente
-    function seleccionarDestino(destino) {
+   function seleccionarDestino(destino) {
 
-        estado.etapa = destino;
-        estado.respuestas.destino = destino;
+    estado.etapa = destino;
+    estado.respuestas.destino = destino;
 
-        mostrarMensaje("Has seleccionado: " + destino + ".");
+    const configuracion = Servicios[destino];
+
+    if (!configuracion) {
+        mostrarMensaje("Estamos preparando este servicio. Pronto estará disponible.");
 
         mostrarOpciones([
             {
@@ -133,10 +136,18 @@ const Asistente = (() => {
                 accion: () => volverInicio()
             }
         ]);
+        return;
     }
 
+    mostrarMensaje(configuracion.pregunta);
 
-    // Regresar al inicio
+    mostrarOpciones(
+        configuracion.opciones.map(opcion => ({
+            texto: opcion.texto,
+            accion: () => seleccionarDestino(opcion.destino)
+        }))
+    );
+}esar al inicio
     function volverInicio() {
 
         conversacion.innerHTML = "";
