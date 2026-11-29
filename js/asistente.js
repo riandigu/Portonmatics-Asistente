@@ -89,15 +89,44 @@ const Asistente = (() => {
     }
 
     // Entrada a cada categoría
+
+    // Entrada a cada categoría
     function iniciarServicio(servicio) {
 
+        estado.etapa = servicio;
         estado.respuestas.servicio = servicio;
 
-        mostrarMensaje(
-            "Perfecto. Vamos a ayudarte con " + servicio + "."
-        );
+        const configuracion = Servicios[servicio];
 
-        // Próximamente conectaremos aquí los recorridos
+        if (!configuracion) {
+            mostrarMensaje("Estamos preparando este servicio. Pronto estará disponible.");
+            mostrarOpciones([
+                {
+                    texto: "Volver al menú principal",
+                    accion: () => volverInicio()
+                }
+            ]);
+            return;
+        }
+
+        mostrarMensaje(configuracion.pregunta);
+
+        mostrarOpciones(
+            configuracion.opciones.map(opcion => ({
+                texto: opcion.texto,
+                accion: () => seleccionarDestino(opcion.destino)
+            }))
+        );
+    }
+
+    // Selección del recorrido correspondiente
+    function seleccionarDestino(destino) {
+
+        estado.etapa = destino;
+        estado.respuestas.destino = destino;
+
+        mostrarMensaje("Has seleccionado: " + destino + ".");
+
         mostrarOpciones([
             {
                 texto: "Volver al menú principal",
@@ -105,6 +134,7 @@ const Asistente = (() => {
             }
         ]);
     }
+
 
     // Regresar al inicio
     function volverInicio() {
