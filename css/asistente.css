@@ -1,1 +1,120 @@
 
+
+/* =====================================
+   PORTÓNMATICS - ASISTENTE VIRTUAL
+   Hoja de estilos principal
+===================================== */
+
+:root {
+    --azul: #0A1F44;
+    --amarillo: #FFD600;
+    --celeste: #E8F4FC;
+    --blanco: #FFFFFF;
+    --texto: #263445;
+    --fondo: #F3F6FA;
+    --borde: #DCE4ED;
+}
+
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background: var(--fondo);
+}
+
+/* Contenedor principal */
+
+#asistente {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--blanco);
+}
+
+/* Encabezado */
+
+#asistente-header {
+    background: var(--azul);
+    color: var(--blanco);
+    padding: 20px 24px;
+    border-bottom: 4px solid var(--amarillo);
+}
+
+.identidad h1 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.identidad span {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: #D8E6F5;
+}
+
+/* Área central */
+
+#asistente-contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+/* Conversación */
+
+#conversacion {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Opciones interactivas */
+
+#opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Pie de página */
+
+#asistente-footer {
+    padding: 14px 20px;
+    text-align: center;
+    font-size: 11px;
+    color: #718096;
+    border-top: 1px solid var(--borde);
+    background: #FAFCFE;
+}
+
+/* Adaptación a pantallas pequeñas */
+
+@media (max-width: 600px) {
+
+    #asistente-header {
+        padding: 16px 18px;
+    }
+
+    #asistente-contenido {
+        padding: 18px;
+    }
+
+    .identidad h1 {
+        font-size: 20px;
+    }
+}
