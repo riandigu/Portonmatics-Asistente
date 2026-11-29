@@ -147,7 +147,8 @@ const Asistente = (() => {
             accion: () => seleccionarDestino(opcion.destino)
         }))
     );
-}esar al inicio
+}
+    // Regresar al inicio
     function volverInicio() {
 
         conversacion.innerHTML = "";
