@@ -1,3 +1,4 @@
+
 const Servicios = {
 
     portones: {
@@ -17,6 +18,16 @@ const Servicios = {
             { texto: "Portón batiente", destino: "nuevo_batiente" },
             { texto: "Portón autoportante", destino: "nuevo_autoportante" },
             { texto: "No estoy seguro, necesito orientación", destino: "nuevo_orientacion" }
+        ]
+    },
+
+    nuevo_corredera: {
+        pregunta: "¿Qué necesitas para tu proyecto de portón corredera?",
+        opciones: [
+            { texto: "Fabricación e instalación completa", destino: "corredera_completa" },
+            { texto: "Solo fabricación del portón", destino: "corredera_fabricacion" },
+            { texto: "Solo instalación", destino: "corredera_instalacion" },
+            { texto: "Necesito asesoría técnica", destino: "corredera_asesoria" }
         ]
     }
 
