@@ -29,6 +29,16 @@ const Servicios = {
             { texto: "Solo instalación", destino: "corredera_instalacion" },
             { texto: "Necesito asesoría técnica", destino: "corredera_asesoria" }
         ]
+    },
+
+    corredera_completa: {
+        pregunta: "¿Qué material tienes pensado para tu portón?",
+        opciones: [
+            { texto: "Estructura metálica", destino: "corredera_metalica" },
+            { texto: "Aluminio", destino: "corredera_aluminio" },
+            { texto: "Madera con estructura metálica", destino: "corredera_madera" },
+            { texto: "No lo tengo definido, necesito orientación", destino: "corredera_material_orientacion" }
+        ]
     }
 
 };
